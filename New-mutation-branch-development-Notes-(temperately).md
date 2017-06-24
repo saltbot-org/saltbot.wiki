@@ -1,4 +1,4 @@
-ACIIL's Documents to explain changes to the experimental "new-mutation-method " branch which otherwise be paragraphs in code comments aimed at the maintainer Synkarius.
+ACIIL's Documents to explain changes to the experimental "new-mutation-method " branch comments aimed at the maintainer Synkarius which otherwise be paragraphs in code.
 
 
 > I am going to take a guess here what you might be missing at this time. Further information of needs will improve this page:
